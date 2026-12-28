@@ -1,0 +1,150 @@
+[
+ {
+  "classe": "Restaurante",
+  "entrada": "0,5\n",
+  "esperado": [
+   "16.25"
+  ]
+ },
+ {
+  "classe": "Cervejaria",
+  "entrada": "2\n1\n1\n",
+  "esperado": [
+   "R$ 57,00"
+  ],
+  "nome": "Cervejaria (2 pequenos, 1 médio, 1 grande = R$ 57,00)"
+ },
+ {
+  "classe": "Circulo",
+  "entrada": "2\n",
+  "esperado": [
+   "12.56"
+  ]
+ },
+ {
+  "classe": "Padaria",
+  "entrada": "100\n10\n",
+  "esperado": [
+   "R$ 48,00",
+   "R$ 4,80"
+  ]
+ },
+ {
+  "classe": "Lanchonete",
+  "entrada": "10\n",
+  "esperado": [
+   "Queijo: 1.0 kg",
+   "Presunto: 0.5 kg",
+   "Carne: 1.0 kg"
+  ]
+ },
+ {
+  "classe": "Cofrinho",
+  "entrada": "10\n4\n3\n2\n1\n2\n",
+  "esperado": [
+   "R$ 3,60"
+  ]
+ },
+ {
+  "classe": "SegundosDoDia",
+  "entrada": "1\n2\n3\n",
+  "esperado": [
+   "3723"
+  ]
+ },
+ {
+  "classe": "SegundosFaltantes",
+  "entrada": "1\n2\n3\n",
+  "esperado": [
+   "82677"
+  ]
+ },
+ {
+  "classe": "CampanhaTime",
+  "entrada": "5\n3\n2\n",
+  "esperado": [
+   "Pontos: 18",
+   "BOA CAMPANHA"
+  ],
+  "nome": "CampanhaTime (18 pontos)"
+ },
+ {
+  "classe": "CampanhaTime",
+  "entrada": "4\n5\n1\n",
+  "esperado": [
+   "Pontos: 17",
+   "DEIXOU A DESEJAR"
+  ],
+  "nome": "CampanhaTime (17 pontos)"
+ },
+ {
+  "classe": "AumentoSalario",
+  "entrada": "1000\n",
+  "esperado": [
+   "1250,00"
+  ]
+ },
+ {
+  "classe": "EntradaFesta",
+  "entrada": "17\n",
+  "esperado": [
+   "menor de idade"
+  ],
+  "nome": "EntradaFesta (17)"
+ },
+ {
+  "classe": "EntradaFesta",
+  "entrada": "18\n",
+  "esperado": [
+   "Maioridade confirmada"
+  ],
+  "nome": "EntradaFesta (18)"
+ },
+ {
+  "classe": "MultiploDois",
+  "entrada": "8\n",
+  "esperado": [
+   "múltiplo de 2"
+  ],
+  "nome": "MultiploDois (8)"
+ },
+ {
+  "classe": "MultiploDois",
+  "entrada": "7\n",
+  "esperado": [],
+  "nome": "MultiploDois (7 não imprime nada)",
+  "proibido": [
+   "múltiplo de 2"
+  ]
+ },
+ {
+  "classe": "QuadradoDiferenca",
+  "entrada": "5\n2\n",
+  "esperado": [
+   "é: 9"
+  ]
+ },
+ {
+  "classe": "QuadradoSoma",
+  "entrada": "1\n2\n3\n",
+  "esperado": [
+   "é: 36"
+  ]
+ },
+ {
+  "classe": "ConversaoMoeda",
+  "entrada": "5,00\n10\n",
+  "esperado": [
+   "R$ 50,00"
+  ]
+ },
+ {
+  "classe": "Pessoa",
+  "entrada": "",
+  "esperado": [
+   "Idade: 19 - Altura: 170.0",
+   "Idade: 20 - Altura: 170.5",
+   "Idade: 21 - Altura: 171.0"
+  ]
+ }
+]

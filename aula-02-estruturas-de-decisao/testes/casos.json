@@ -1,0 +1,483 @@
+[
+ {
+  "classe": "Bonus_Salario",
+  "entrada": "1000\n5\n",
+  "esperado": [
+   "Valor do bônus: R$ 200,00"
+  ],
+  "nome": "Bonus_Salario (5 anos = 20%)"
+ },
+ {
+  "classe": "Bonus_Salario",
+  "entrada": "1000\n4\n",
+  "esperado": [
+   "Valor do bônus: R$ 100,00"
+  ],
+  "nome": "Bonus_Salario (4 anos = 10%)"
+ },
+ {
+  "classe": "Calcular_Media_Nota",
+  "entrada": "10\n10\n",
+  "esperado": [
+   "Aprovado com distinção"
+  ],
+  "nome": "Media_Nota 10"
+ },
+ {
+  "classe": "Calcular_Media_Nota",
+  "entrada": "8\n6\n",
+  "esperado": [
+   "Aprovado"
+  ],
+  "nome": "Media_Nota 7",
+  "proibido": [
+   "distinção"
+  ]
+ },
+ {
+  "classe": "Calcular_Media_Nota",
+  "entrada": "4\n4\n",
+  "esperado": [
+   "Exame"
+  ],
+  "nome": "Media_Nota 4"
+ },
+ {
+  "classe": "Calcular_Media_Nota",
+  "entrada": "2\n1\n",
+  "esperado": [
+   "Reprovado"
+  ],
+  "nome": "Media_Nota 1,5"
+ },
+ {
+  "classe": "Calcular_Media_Tres_Notas",
+  "entrada": "8\n8\n8\n",
+  "esperado": [
+   "Aprovado"
+  ],
+  "nome": "3 Notas aprovado"
+ },
+ {
+  "classe": "Calcular_Media_Tres_Notas",
+  "entrada": "5\n5\n5\n7\n",
+  "esperado": [
+   "média final é: 6,00",
+   "Aprovado no exame"
+  ],
+  "nome": "3 Notas exame aprovado"
+ },
+ {
+  "classe": "Calcular_Media_Tres_Notas",
+  "entrada": "4\n4\n4\n2\n",
+  "esperado": [
+   "média final é: 3,00",
+   "Reprovado no exame"
+  ],
+  "nome": "3 Notas exame reprovado"
+ },
+ {
+  "classe": "Calcular_Media_Tres_Notas",
+  "entrada": "1\n1\n1\n",
+  "esperado": [
+   "Reprovado sem direito a exame"
+  ],
+  "nome": "3 Notas reprovado direto"
+ },
+ {
+  "classe": "Calculo_Comissao_Salario",
+  "entrada": "3000\n",
+  "esperado": [
+   "Comissão (10%): R$ 300,00",
+   "Salário Bruto: R$ 1500,00"
+  ],
+  "nome": "Comissão (3000)"
+ },
+ {
+  "classe": "Calculo_Comissao_Salario",
+  "entrada": "2000\n",
+  "esperado": [
+   "Comissão (10%): R$ 0,00",
+   "Salário Bruto: R$ 1200,00"
+  ],
+  "nome": "Comissão (2000: sem comissão)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "1\n",
+  "esperado": [
+   "Alimento não-perecível"
+  ],
+  "nome": "Classificacao_Produto (código 1)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "3\n",
+  "esperado": [
+   "Alimento perecível"
+  ],
+  "nome": "Classificacao_Produto (código 3)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "6\n",
+  "esperado": [
+   "Vestuário"
+  ],
+  "nome": "Classificacao_Produto (código 6)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "7\n",
+  "esperado": [
+   "Higiene pessoal"
+  ],
+  "nome": "Classificacao_Produto (código 7)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "9\n",
+  "esperado": [
+   "Utensílios domésticos"
+  ],
+  "nome": "Classificacao_Produto (código 9)"
+ },
+ {
+  "classe": "Classificacao_Produto",
+  "entrada": "11\n",
+  "esperado": [
+   "Inválido"
+  ],
+  "nome": "Classificacao_Produto (código 11)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "1\n",
+  "esperado": [
+   "Alimento não-perecível"
+  ],
+  "nome": "Classificacao_Produto_Case (código 1)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "3\n",
+  "esperado": [
+   "Alimento perecível"
+  ],
+  "nome": "Classificacao_Produto_Case (código 3)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "6\n",
+  "esperado": [
+   "Vestuário"
+  ],
+  "nome": "Classificacao_Produto_Case (código 6)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "7\n",
+  "esperado": [
+   "Higiene pessoal"
+  ],
+  "nome": "Classificacao_Produto_Case (código 7)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "9\n",
+  "esperado": [
+   "Utensílios domésticos"
+  ],
+  "nome": "Classificacao_Produto_Case (código 9)"
+ },
+ {
+  "classe": "Classificacao_Produto_Case",
+  "entrada": "11\n",
+  "esperado": [
+   "Inválido"
+  ],
+  "nome": "Classificacao_Produto_Case (código 11)"
+ },
+ {
+  "classe": "Emprestimo_Bancario",
+  "entrada": "3000\n10\n1500\n",
+  "esperado": [
+   "Empréstimo aprovado"
+  ],
+  "nome": "Empréstimo aprovado"
+ },
+ {
+  "classe": "Emprestimo_Bancario",
+  "entrada": "6000\n10\n1500\n",
+  "esperado": [
+   "Empréstimo negado"
+  ],
+  "nome": "Empréstimo negado"
+ },
+ {
+  "classe": "Forma_De_Pagamento",
+  "entrada": "100\n1\n",
+  "esperado": [
+   "Valor a pagar: R$ 90,00"
+  ],
+  "nome": "Forma_De_Pagamento CP 1"
+ },
+ {
+  "classe": "Forma_De_Pagamento",
+  "entrada": "100\n2\n",
+  "esperado": [
+   "Valor a pagar: R$ 95,00"
+  ],
+  "nome": "Forma_De_Pagamento CP 2"
+ },
+ {
+  "classe": "Forma_De_Pagamento",
+  "entrada": "100\n3\n",
+  "esperado": [
+   "Valor a pagar: R$ 100,00"
+  ],
+  "nome": "Forma_De_Pagamento CP 3"
+ },
+ {
+  "classe": "Forma_De_Pagamento",
+  "entrada": "100\n4\n",
+  "esperado": [
+   "Valor a pagar: R$ 110,00"
+  ],
+  "nome": "Forma_De_Pagamento CP 4"
+ },
+ {
+  "classe": "Forma_De_Pagamento",
+  "entrada": "100\n9\n",
+  "esperado": [
+   "Código de pagamento inválido"
+  ],
+  "nome": "Forma_De_Pagamento CP inválido"
+ },
+ {
+  "classe": "Gasto_Encher_Tanque",
+  "entrada": "G\n50\n",
+  "esperado": [
+   "R$ 90,00"
+  ],
+  "nome": "Tanque gasolina"
+ },
+ {
+  "classe": "Gasto_Encher_Tanque",
+  "entrada": "A\n50\n",
+  "esperado": [
+   "R$ 50,00"
+  ],
+  "nome": "Tanque álcool"
+ },
+ {
+  "classe": "Media_Final",
+  "entrada": "8\n6\n",
+  "esperado": [
+   "Aluno aprovado"
+  ],
+  "nome": "Media_Final aprovado"
+ },
+ {
+  "classe": "Media_Final",
+  "entrada": "5\n6\n",
+  "esperado": [
+   "Aluno reprovado"
+  ],
+  "nome": "Media_Final reprovado"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "10\n",
+  "esperado": [
+   "R$ 30.0"
+  ],
+  "nome": "Plano de saúde, 10 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "11\n",
+  "esperado": [
+   "R$ 60.0"
+  ],
+  "nome": "Plano de saúde, 11 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "29\n",
+  "esperado": [
+   "R$ 60.0"
+  ],
+  "nome": "Plano de saúde, 29 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "30\n",
+  "esperado": [
+   "R$ 120.0"
+  ],
+  "nome": "Plano de saúde, 30 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "45\n",
+  "esperado": [
+   "R$ 120.0"
+  ],
+  "nome": "Plano de saúde, 45 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "46\n",
+  "esperado": [
+   "R$ 150.0"
+  ],
+  "nome": "Plano de saúde, 46 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "59\n",
+  "esperado": [
+   "R$ 150.0"
+  ],
+  "nome": "Plano de saúde, 59 anos"
+ },
+ {
+  "classe": "Mensalidade_Plano_Saude",
+  "entrada": "60\n",
+  "esperado": [
+   "R$ 300.0"
+  ],
+  "nome": "Plano de saúde, 60 anos"
+ },
+ {
+  "classe": "Par_Ou_Impar",
+  "entrada": "4\n",
+  "esperado": [
+   "PAR"
+  ],
+  "nome": "Par"
+ },
+ {
+  "classe": "Par_Ou_Impar",
+  "entrada": "7\n",
+  "esperado": [
+   "ÍMPAR"
+  ],
+  "nome": "Ímpar"
+ },
+ {
+  "classe": "Peso_Ideal",
+  "entrada": "1,80\nM\n",
+  "esperado": [
+   "Peso Ideal: 72,86 kg"
+  ],
+  "nome": "Peso ideal M"
+ },
+ {
+  "classe": "Peso_Ideal",
+  "entrada": "1,60\nF\n",
+  "esperado": [
+   "Peso Ideal: 54,66 kg"
+  ],
+  "nome": "Peso ideal F"
+ },
+ {
+  "classe": "Tres_Numeros_Inteiros",
+  "entrada": "3\n9\n5\n",
+  "esperado": [
+   "é: 9"
+  ]
+ },
+ {
+  "classe": "Valor_Estacionamento",
+  "entrada": "10\n0\n11\n0\n",
+  "esperado": [
+   "1 hora(s)",
+   "R$ 4,00"
+  ],
+  "nome": "Estacionamento 1h"
+ },
+ {
+  "classe": "Valor_Estacionamento",
+  "entrada": "10\n0\n11\n1\n",
+  "esperado": [
+   "2 hora(s)",
+   "R$ 6,00"
+  ],
+  "nome": "Estacionamento 1h01"
+ },
+ {
+  "classe": "Valor_Estacionamento",
+  "entrada": "10\n0\n13\n30\n",
+  "esperado": [
+   "4 hora(s)",
+   "R$ 8,00"
+  ],
+  "nome": "Estacionamento 3h30"
+ },
+ {
+  "classe": "Valores_Lado_Triangulo",
+  "entrada": "3\n3\n3\n",
+  "esperado": [
+   "EQUILÁTERO"
+  ],
+  "nome": "Triângulo equilátero"
+ },
+ {
+  "classe": "Valores_Lado_Triangulo",
+  "entrada": "3\n3\n4\n",
+  "esperado": [
+   "ISÓSCELES"
+  ],
+  "nome": "Triângulo isósceles"
+ },
+ {
+  "classe": "Valores_Lado_Triangulo",
+  "entrada": "3\n4\n5\n",
+  "esperado": [
+   "ESCALENO"
+  ],
+  "nome": "Triângulo escaleno"
+ },
+ {
+  "classe": "Valores_Lado_Triangulo",
+  "entrada": "1\n2\n10\n",
+  "esperado": [
+   "NÃO podem formar"
+  ],
+  "nome": "Triângulo impossível"
+ },
+ {
+  "classe": "VerificarIdade",
+  "entrada": "20\n",
+  "esperado": [
+   "maior de idade"
+  ],
+  "nome": "Idade 20"
+ },
+ {
+  "classe": "VerificarIdade",
+  "entrada": "15\n",
+  "esperado": [
+   "menor de idade"
+  ],
+  "nome": "Idade 15"
+ },
+ {
+  "classe": "VerificarIdade",
+  "entrada": "-1\n",
+  "esperado": [
+   "Idade inválida"
+  ],
+  "nome": "Idade -1"
+ },
+ {
+  "classe": "VerificarIdade",
+  "entrada": "abc\n",
+  "esperado": [
+   "Entrada inválida"
+  ],
+  "nome": "Idade texto"
+ }
+]
