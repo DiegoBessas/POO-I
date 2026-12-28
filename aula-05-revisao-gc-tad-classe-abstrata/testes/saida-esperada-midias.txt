@@ -1,0 +1,17 @@
+Enter the number of media items: Media #1 data:
+Type (1 - CD / 2 - DVD): Title: Total time (min): Available (true/false): Comment: Artist: Number of tracks: Media #2 data:
+Type (1 - CD / 2 - DVD): Title: Total time (min): Available (true/false): Comment: Director: 
+MEDIA REPORT:
+Title: Abbey Road
+Total Time: 47 min
+Available: Yes
+Comment: clássico
+Artist: The Beatles
+Number of Tracks: 17
+-------------------------
+Title: Matrix
+Total Time: 136 min
+Available: No
+Comment: ficção
+Director: Wachowski
+-------------------------
