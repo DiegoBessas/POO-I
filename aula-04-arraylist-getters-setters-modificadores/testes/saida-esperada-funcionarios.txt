@@ -1,0 +1,8 @@
+Enter the number of employees: Employee #1 data:
+Outsourced (y/n)? Name: Hours: Value per hour: Employee #2 data:
+Outsourced (y/n)? Name: Hours: Value per hour: Additional charge: Employee #3 data:
+Outsourced (y/n)? Name: Hours: Value per hour: 
+PAYMENTS:
+Maria Silva - $ 205.00
+João Souza - $ 1720.00
+Ana - $ 98.00

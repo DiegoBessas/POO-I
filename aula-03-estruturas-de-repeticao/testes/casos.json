@@ -1,0 +1,125 @@
+[
+ {
+  "classe": "Escrever_E_Somar_Numeros_Dez_Vezes",
+  "entrada": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n",
+  "esperado": [
+   "soma dos números digitados é: 55"
+  ],
+  "nome": "Soma de 10 números"
+ },
+ {
+  "classe": "Escrever_Nome_Usuario_Dez_Vezes",
+  "entrada": "Ana\n",
+  "esperado": [
+   "Digite o nome"
+  ],
+  "nome": "Nome 10 vezes"
+ },
+ {
+  "classe": "Escrever_Nome_Usuario_N_Vezes",
+  "entrada": "Ana\n3\n",
+  "esperado": [
+   "Digite o número de vezes"
+  ],
+  "nome": "Nome N vezes"
+ },
+ {
+  "classe": "Ler_Fazer_Media_Idade_Vinte_Pessoas",
+  "entrada": "20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n20\n",
+  "esperado": [
+   "é: 20.0"
+  ],
+  "nome": "Média de idades"
+ },
+ {
+  "classe": "Ler_Idade_Definir_Maioridade_Vinte_Pessoas",
+  "entrada": "17\n17\n17\n17\n17\n17\n17\n17\n17\n17\n18\n18\n18\n18\n18\n18\n18\n18\n18\n18\n",
+  "esperado": [
+   "maiores de idade: 10"
+  ],
+  "nome": "Maioridade"
+ },
+ {
+  "classe": "Ler_Nome_Idade_Dez_Pessoas_Exibir_Nome_Mais_Novo",
+  "entrada": "P0\n40\nP1\n39\nP2\n38\nP3\n37\nP4\n36\nP5\n35\nP6\n34\nP7\n33\nP8\n32\nP9\n31\n",
+  "esperado": [
+   "mais nova é: P9"
+  ],
+  "nome": "Pessoa mais nova"
+ },
+ {
+  "classe": "Ler_Numero_Fazer_Tabuada",
+  "entrada": "7\n",
+  "esperado": [
+   "7 x 1 = 7",
+   "7 x 10 = 70"
+  ],
+  "nome": "Tabuada do 7"
+ },
+ {
+  "classe": "Ler_Sequencia_Numeros_Fazer_Soma",
+  "entrada": "5\n10\n-1\n",
+  "esperado": [
+   "resultado final da soma é: 15"
+  ],
+  "nome": "Soma até negativo"
+ },
+ {
+  "classe": "Ler_Somar_Idade_Vinte_Pessoas",
+  "entrada": "10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n10\n",
+  "esperado": [
+   "idades das 20 pessoas é: 200"
+  ],
+  "nome": "Soma de idades"
+ },
+ {
+  "classe": "Ler_Vinte_Numeros_Dizer_Quais_Estao_Entre_Zero_E_Cem",
+  "entrada": "0\n50\n100\n101\n150\n200\n201\n250\n8\n9\n10\n7\n-5\n2\n4\n6\n1\n3\n99\n300\n",
+  "esperado": [
+   "entre 0 e 100: 13"
+  ],
+  "nome": "20 números: entre 0 e 100 (inclusivo)"
+ },
+ {
+  "classe": "Ler_Vinte_Numeros_Exibir_Numeros_Pares",
+  "entrada": "0\n50\n100\n101\n150\n200\n201\n250\n8\n9\n10\n7\n-5\n2\n4\n6\n1\n3\n99\n300\n",
+  "esperado": [
+   "números pares: 12"
+  ],
+  "nome": "20 números: pares"
+ },
+ {
+  "classe": "Ler_Vinte_Numeros_Mostar_Maiores_Que_Oito",
+  "entrada": "0\n50\n100\n101\n150\n200\n201\n250\n8\n9\n10\n7\n-5\n2\n4\n6\n1\n3\n99\n300\n",
+  "esperado": [
+   "maiores que oito: 11"
+  ],
+  "nome": "20 números: maiores que 8"
+ },
+ {
+  "classe": "Ler_Vinte_Numeros_Mostrar_Quais_Entre_Zero_A_Cem_CentoEum_A_Duzentos_Acima_Duzentos",
+  "entrada": "0\n50\n100\n101\n150\n200\n201\n250\n8\n9\n10\n7\n-5\n2\n4\n6\n1\n3\n99\n300\n",
+  "esperado": [
+   "entre 0 e 100: 13",
+   "entre 101 e 200: 3",
+   "acima de 200: 3"
+  ],
+  "nome": "20 números: faixas 0–100, 101–200, >200"
+ },
+ {
+  "classe": "Soma_Numeros_Um_A_Quinze",
+  "entrada": "",
+  "esperado": [
+   "é: 120"
+  ],
+  "nome": "Soma de 1 a 15"
+ },
+ {
+  "classe": "Vintes_Vezes_Amo_Algoritmos",
+  "entrada": "",
+  "esperado": [
+   "20 - "
+  ],
+  "nome": "20 mensagens"
+ }
+]

@@ -1,0 +1,8 @@
+Enter the number of products: Product #1 data:
+Common, used or imported (c/u/i)? Name: Price: Product #2 data:
+Common, used or imported (c/u/i)? Name: Price: Manufacture date (DD/MM/YYYY): Product #3 data:
+Common, used or imported (c/u/i)? Name: Price: Customs fee: 
+PRICE TAGS:
+Lápis $ 2.50
+Notebook (used) $ 1200.00 (Manufacture date: 15/03/2020)
+Tablet $ 850.00 (Customs fee: $ 50.00)

@@ -1,0 +1,6 @@
+Quantos veículos deseja cadastrar? Dados do veículo #1:
+Marca: Preço: Dados do veículo #2:
+Marca: Preço: 
+--- RELATÓRIO DE VEÍCULOS ---
+Marca: Fiat Uno | Valor: R$ 25000,50
+Marca: Volvo | Valor: R$ 0,00
