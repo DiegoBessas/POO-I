@@ -1,0 +1,11 @@
+=== PEDIDO ===
+  ItemPedido{ Produto[001] 'Caneta Azul BIC' = R$ 3,50  x5  subtotal=R$17,50 }
+  ItemPedido{ Produto[002] 'Caderno Universitário 200 folhas' = R$ 29,90  x2  subtotal=R$59,80 }
+  ItemPedido{ Produto[003] 'Mochila Escolar 30L' = R$ 149,99  x1  subtotal=R$149,99 }
+TOTAL DO PEDIDO: R$ 227,29
+
+--- Segundo pedido ---
+=== PEDIDO ===
+  ItemPedido{ Produto[002] 'Caderno Universitário 200 folhas' = R$ 29,90  x10  subtotal=R$299,00 }
+  ItemPedido{ Produto[001] 'Caneta Azul BIC' = R$ 3,50  x20  subtotal=R$70,00 }
+TOTAL DO PEDIDO: R$ 369,00

@@ -1,0 +1,19 @@
+=== TESTE 1: Construtor com horário atual (despertar = 00:00:00 por padrão) ===
+Despertador{ atual=14:30:00 | despertar=00:00:00 }
+Hora atual: 14:30:00
+Hora despertar: 00:00:00
+
+=== TESTE 2: Configurando alarme para 14:30:03 ===
+Despertador{ atual=14:30:00 | despertar=14:30:03 }
+
+=== TESTE 3: Avançando o relógio segundo a segundo ===
+14:30:01
+14:30:02
+14:30:03  ** ALARME ***
+14:30:04
+14:30:05
+
+=== TESTE 4: Virada de dia ===
+23:59:59
+00:00:00  ** ALARME ***
+00:00:01

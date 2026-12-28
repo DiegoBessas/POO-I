@@ -1,0 +1,15 @@
+Felipe Oliveira adicionado ao departamento Ciência da Computação
+Maria Silva adicionado ao departamento Ciência da Computação
+João Rocha adicionado ao departamento Ciência da Computação
+
+--- Departamento: Ciência da Computação ---
+  • Prof. Felipe Oliveira (POO e Arquitetura)
+  • Prof. Maria Silva (Banco de Dados)
+  • Prof. João Rocha (Redes de Computadores)
+Maria Silva removido do departamento Ciência da Computação
+
+--- Departamento: Ciência da Computação ---
+  • Prof. Felipe Oliveira (POO e Arquitetura)
+  • Prof. João Rocha (Redes de Computadores)
+
+Professor ainda existe: Prof. Maria Silva (Banco de Dados)

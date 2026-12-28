@@ -1,0 +1,9 @@
+=== Relatório de Bônus ===
+
+Ana Beatriz [Gerente] | Salário: R$8000,00 | Bônus: R$1600,00
+Carlos Lima [Gerente] | Salário: R$9500,00 | Bônus: R$1900,00
+Diego Souza [Desenvolvedor] | Salário: R$5000,00 | Bônus: R$500,00
+Fernanda Costa [Desenvolvedor] | Salário: R$6200,00 | Bônus: R$620,00
+Gustavo Reis [Desenvolvedor] | Salário: R$4800,00 | Bônus: R$480,00
+
+=== Total de Bônus a Pagar: R$5100,00 ===

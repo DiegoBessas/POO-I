@@ -1,0 +1,31 @@
+Item adicionado ao acervo: Java: Como Programar
+Item adicionado ao acervo: Effective Java
+Item adicionado ao acervo: Algorithms
+Item adicionado ao acervo: Java Magazine
+Item adicionado ao acervo: InfoQ Brasil
+
+=== Acervo Completo da Biblioteca FANS ===
+  • [DISPONÍVEL] [L001] Java: Como Programar — Livro | Autor: Harvey Deitel (Americano) | 1600 pgs | Pearson
+  • [DISPONÍVEL] [L002] Effective Java — Livro | Autor: Joshua Bloch (Americano) | 412 pgs | Addison-Wesley
+  • [DISPONÍVEL] [L003] Algorithms — Livro | Autor: Robert Sedgewick (Americano) | 955 pgs | Addison-Wesley
+  • [DISPONÍVEL] [R001] Java Magazine — Revista | Edição 98 | Março/2024
+  • [DISPONÍVEL] [R002] InfoQ Brasil — Revista | Edição 12 | Abril/2024
+
+--- Realizando empréstimos ---
+✔ 'Java: Como Programar' emprestado com sucesso.
+✔ 'Java Magazine' emprestado com sucesso.
+✘ 'Java: Como Programar' já está emprestado.
+
+=== Itens Disponíveis na Biblioteca FANS ===
+  • [DISPONÍVEL] [L002] Effective Java — Livro | Autor: Joshua Bloch (Americano) | 412 pgs | Addison-Wesley
+  • [DISPONÍVEL] [L003] Algorithms — Livro | Autor: Robert Sedgewick (Americano) | 955 pgs | Addison-Wesley
+  • [DISPONÍVEL] [R002] InfoQ Brasil — Revista | Edição 12 | Abril/2024
+
+--- Devolvendo item ---
+✔ 'Java: Como Programar' devolvido com sucesso.
+
+=== Itens Disponíveis na Biblioteca FANS ===
+  • [DISPONÍVEL] [L001] Java: Como Programar — Livro | Autor: Harvey Deitel (Americano) | 1600 pgs | Pearson
+  • [DISPONÍVEL] [L002] Effective Java — Livro | Autor: Joshua Bloch (Americano) | 412 pgs | Addison-Wesley
+  • [DISPONÍVEL] [L003] Algorithms — Livro | Autor: Robert Sedgewick (Americano) | 955 pgs | Addison-Wesley
+  • [DISPONÍVEL] [R002] InfoQ Brasil — Revista | Edição 12 | Abril/2024

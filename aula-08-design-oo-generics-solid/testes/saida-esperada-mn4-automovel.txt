@@ -1,0 +1,28 @@
+╔══════════════════════════════════════╗
+  AUTOMÓVEL: Toyota Corolla
+  Quilometragem: 45230,5 km
+  Motor{ potencia=128 hp, combustivel=50,00 L }
+  Pneus:
+    [0] Diant. Esq. → Pneu{ marca='Michelin', pressao=32,0 PSI }
+    [1] Diant. Dir. → Pneu{ marca='Michelin', pressao=32,0 PSI }
+    [2] Tras. Esq. → Pneu{ marca='Bridgestone', pressao=34,0 PSI }
+    [3] Tras. Dir. → Pneu{ marca='Bridgestone', pressao=34,0 PSI }
+╚══════════════════════════════════════╝
+
+[Abastecendo com 20L...]
+Combustível após abastecimento: 70,00 L
+
+[Calibrando pneu traseiro esquerdo para 36 PSI...]
+Pneu{ marca='Bridgestone', pressao=36,0 PSI }
+
+=== Automóvel após manutenção ===
+╔══════════════════════════════════════╗
+  AUTOMÓVEL: Toyota Corolla
+  Quilometragem: 45230,5 km
+  Motor{ potencia=128 hp, combustivel=70,00 L }
+  Pneus:
+    [0] Diant. Esq. → Pneu{ marca='Michelin', pressao=32,0 PSI }
+    [1] Diant. Dir. → Pneu{ marca='Michelin', pressao=32,0 PSI }
+    [2] Tras. Esq. → Pneu{ marca='Bridgestone', pressao=36,0 PSI }
+    [3] Tras. Dir. → Pneu{ marca='Bridgestone', pressao=34,0 PSI }
+╚══════════════════════════════════════╝

@@ -1,0 +1,11 @@
+=== Sistema de Gestão de Pessoas ===
+
+Funcionario{ nome='Diego Silva', cargo='Desenvolvedor Java', salario=R$6500,00, Departamento{ nome='Tecnologia da Informação', localizacao='Bloco A' } }
+Funcionario{ nome='Ana Oliveira', cargo='Analista de Sistemas', salario=R$7200,00, Departamento{ nome='Tecnologia da Informação', localizacao='Bloco A' } }
+Funcionario{ nome='Carlos Mendes', cargo='Gerente de RH', salario=R$9000,00, Departamento{ nome='Recursos Humanos', localizacao='Bloco B' } }
+
+[Aplicando reajuste de 10% ao funcionário Diego Silva...]
+Funcionario{ nome='Diego Silva', cargo='Desenvolvedor Java', salario=R$7150,00, Departamento{ nome='Tecnologia da Informação', localizacao='Bloco A' } }
+
+[Transferindo Ana Oliveira para Recursos Humanos...]
+Funcionario{ nome='Ana Oliveira', cargo='Analista de Sistemas', salario=R$7200,00, Departamento{ nome='Recursos Humanos', localizacao='Bloco B' } }
